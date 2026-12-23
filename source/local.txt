@@ -132,6 +132,11 @@
 # Scrapes homepages of domains every few days; does not honor robots.txt
 2600:1900:4000:cece::/64
 
+# Deepfield Crawler (hosted on GCP)
+# SRC: 2620:ce:e001::380:0:0
+2620:ce:e000::/48
+2620:ce:e001::/48
+
 # Facebook AI crawlers; does not honor robots.txt
 # Usually like 2a03:2880:15ff::, 2a03:2880:25ff::, 2a03:2880:3ff::, 2a03:2880:f804:9::, 2a03:2880:f808:43::
 2a03:2880::/34
@@ -286,12 +291,3 @@
 # Hetzner - 2026-07
 # SRC: 2a01:4f9:6b:291e::2
 2a01:4f9:6b:291e::/64
-
-# LINODE (US) - 2026-08
-# SRC: 2600:3c0a::2000:1aff:fe8e:f7a
-2600:3c0a::2000:1aff:fe8e:0/116
-2a0a:20c0:f001:3609:ae1f:6bff::/116
-
-# OVH - 2026-11
-# SRC: 2001:41d0:701:1000::4cd7
-2001:41d0:701:1000::/64
